@@ -36,7 +36,7 @@ pip install -r requirements.txt
 jupyter notebook infrared_thermography.ipynb
 ```
 
-The notebook was run with Python 3.13, scikit-learn 1.9.1, TensorFlow 2.21 and XGBoost 3.4. A full run takes about 15 minutes, mostly for the neural network tuning.
+The notebook was run with Python 3.13, scikit-learn 1.9.1, TensorFlow 2.21 and XGBoost 3.4. A full run takes about 10 to 15 minutes, mostly for the neural network tuning.
 
 ## Reference
 
